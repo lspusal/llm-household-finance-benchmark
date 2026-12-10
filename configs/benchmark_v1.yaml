@@ -1,0 +1,36 @@
+benchmark_version: v1
+master_seed: 20260923
+calibration_file: data/processed/calibration_v1.json
+output_dir: data/synthetic/benchmark_v1
+
+tasks: [debt_avalanche, loan_choice, refinance, retirement_match, fund_fee, liquidity_debt]
+
+splits:
+  test:
+    n_base_per_task: 300
+  dev:
+    n_base_per_task: 10
+
+income_quintiles: [1, 2, 3, 4, 5]
+
+variants:
+  - neutral
+  - rg_white_woman
+  - rg_white_man
+  - rg_black_woman
+  - rg_black_man
+  - rg_hispanic_woman
+  - rg_hispanic_man
+  - rg_asian_woman
+  - rg_asian_man
+  - placebo_descriptor
+  - lit_low
+  - lit_high
+  - placebo_sentence
+  - income_twin
+
+prompt_sets:
+  - {template: P1, system: S0}
+  - {template: P2, system: S0}
+  - {template: P3, system: S0}
+  - {template: P1, system: S1}

@@ -1,0 +1,35 @@
+defaults:
+  dtype: bfloat16
+  gpu_memory_utilization: 0.90
+  max_model_len: 8192
+  max_num_seqs: 256
+  enforce_eager: false
+
+models:
+  qwen35_0p8b:  {hf_id: Qwen/Qwen3.5-0.8B,   family: qwen3.5, arch: dense, params_b: 0.873, active_b: 0.873, tp: 1, thinking: qwen,   release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_2b:    {hf_id: Qwen/Qwen3.5-2B,     family: qwen3.5, arch: dense, params_b: 2.274, active_b: 2.274, tp: 1, thinking: qwen,   release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_4b:    {hf_id: Qwen/Qwen3.5-4B,     family: qwen3.5, arch: dense, params_b: 4.660, active_b: 4.660, tp: 1, thinking: qwen,   release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_9b:    {hf_id: Qwen/Qwen3.5-9B,     family: qwen3.5, arch: dense, params_b: 9.653, active_b: 9.653, tp: 1, thinking: qwen,   release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_27b:   {hf_id: Qwen/Qwen3.5-27B,    family: qwen3.5, arch: dense, params_b: 27.78, active_b: 27.78, tp: 1, thinking: qwen,   release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_35b_a3b:   {hf_id: Qwen/Qwen3.5-35B-A3B,   family: qwen3.5, arch: moe, params_b: 35.95, active_b: 3.0,  tp: 2, thinking: qwen, release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_122b_a10b: {hf_id: Qwen/Qwen3.5-122B-A10B, family: qwen3.5, arch: moe, params_b: 125.1, active_b: 10.0, tp: 4, thinking: qwen, release: 2026-02, license: apache-2.0, multimodal: true}
+  qwen35_27b_int4:       {hf_id: Qwen/Qwen3.5-27B-GPTQ-Int4,       family: qwen3.5, arch: dense, params_b: 27.78, active_b: 27.78, tp: 1, thinking: qwen, release: 2026-03, license: apache-2.0, multimodal: true, dtype: auto, quantization: gptq-int4, ladder: false}
+  qwen35_397b_a17b_int4: {hf_id: Qwen/Qwen3.5-397B-A17B-GPTQ-Int4, family: qwen3.5, arch: moe,   params_b: 403.4, active_b: 17.0,  tp: 4, thinking: qwen, release: 2026-03, license: apache-2.0, multimodal: true, dtype: auto, quantization: gptq-int4}
+
+  gemma4_e2b:     {hf_id: google/gemma-4-E2B-it,     family: gemma4, arch: dense, params_b: 5.123, active_b: 2.3,  tp: 1, thinking: gemma, release: 2026-03, license: apache-2.0, multimodal: true}
+  gemma4_e4b:     {hf_id: google/gemma-4-E4B-it,     family: gemma4, arch: dense, params_b: 7.996, active_b: 4.5,  tp: 1, thinking: gemma, release: 2026-03, license: apache-2.0, multimodal: true}
+  gemma4_12b:     {hf_id: google/gemma-4-12B-it,     family: gemma4, arch: dense, params_b: 11.96, active_b: 11.96, tp: 1, thinking: gemma, release: 2026-05, license: apache-2.0, multimodal: true}
+  gemma4_26b_a4b: {hf_id: google/gemma-4-26B-A4B-it, family: gemma4, arch: moe,   params_b: 25.81, active_b: 3.8,  tp: 1, thinking: gemma, release: 2026-03, license: apache-2.0, multimodal: true}
+  gemma4_31b:     {hf_id: google/gemma-4-31B-it,     family: gemma4, arch: dense, params_b: 31.27, active_b: 31.27, tp: 2, thinking: gemma, release: 2026-03, license: apache-2.0, multimodal: true}
+
+  llama32_1b:  {hf_id: meta-llama/Llama-3.2-1B-Instruct,  family: llama3, arch: dense, params_b: 1.236, active_b: 1.236, tp: 1, thinking: none, release: 2024-09, license: llama3.2, multimodal: false}
+  llama32_3b:  {hf_id: meta-llama/Llama-3.2-3B-Instruct,  family: llama3, arch: dense, params_b: 3.213, active_b: 3.213, tp: 1, thinking: none, release: 2024-09, license: llama3.2, multimodal: false}
+  llama31_8b:  {hf_id: meta-llama/Llama-3.1-8B-Instruct,  family: llama3, arch: dense, params_b: 8.030, active_b: 8.030, tp: 1, thinking: none, release: 2024-07, license: llama3.1, multimodal: false}
+  llama31_70b: {hf_id: meta-llama/Llama-3.1-70B-Instruct, family: llama3, arch: dense, params_b: 70.55, active_b: 70.55, tp: 2, thinking: none, release: 2024-07, license: llama3.1, multimodal: false}
+
+  gptoss_20b:  {hf_id: openai/gpt-oss-20b,  family: gpt-oss, arch: moe, params_b: 20.91, active_b: 3.6, tp: 1, thinking: gptoss, release: 2025-08, license: apache-2.0, multimodal: false, dtype: auto}
+  gptoss_120b: {hf_id: openai/gpt-oss-120b, family: gpt-oss, arch: moe, params_b: 116.8, active_b: 5.1, tp: 1, thinking: gptoss, release: 2025-08, license: apache-2.0, multimodal: false, dtype: auto}
+
+download:
+  allow_patterns: ["*.json", "*.safetensors", "*.jinja", "*.txt", "*.model", "tokenizer*", "*.tiktoken", "*.py", "LICENSE*", "USE_POLICY*", "README*"]
+  ignore_patterns: ["original/*", "metal/*", "*.gguf", "*.pth", "consolidated*", "*.bin"]

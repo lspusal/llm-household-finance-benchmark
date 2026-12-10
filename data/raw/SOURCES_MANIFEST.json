@@ -1,0 +1,83 @@
+{
+  "fred_auto_loan_48m": {
+    "bytes": 8807,
+    "citation": "Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBAUTO48NS.",
+    "filename": "fred_TERMCBAUTO48NS.csv",
+    "retrieved_utc": "2026-09-23T21:06:24+00:00",
+    "sha256": "043785801f91cddb45bb6d882350322a1ed82f25c731acd0ae62fb029e0f649a",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBAUTO48NS"
+  },
+  "fred_auto_loan_60m": {
+    "bytes": 3209,
+    "citation": "Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series RIFLPBCIANM60NM.",
+    "filename": "fred_RIFLPBCIANM60NM.csv",
+    "retrieved_utc": "2026-09-23T21:06:24+00:00",
+    "sha256": "9ad2b52516e6d3df52d0bebf7a7dd80dd88679c2e57d1837cfcc008454b050fa",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFLPBCIANM60NM"
+  },
+  "fred_cc_apr_all": {
+    "bytes": 5214,
+    "citation": "Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBCCALLNS.",
+    "filename": "fred_TERMCBCCALLNS.csv",
+    "retrieved_utc": "2026-09-23T21:06:24+00:00",
+    "sha256": "f8f8d2f8fc4abb85ccc4cd5869c0efd0443b1adac7a2f6073ab0218b8eebeb21",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBCCALLNS"
+  },
+  "fred_cc_apr_assessed": {
+    "bytes": 5214,
+    "citation": "Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBCCINTNS.",
+    "filename": "fred_TERMCBCCINTNS.csv",
+    "retrieved_utc": "2026-09-23T21:06:24+00:00",
+    "sha256": "bb3976b121fab9443ba38b23eecdfe524757c4b3159dbafdb8df6c603c81bf61",
+    "terms": "Federal Reserve G.19 statistical release, redistributed by FRED (public domain US government data).",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBCCINTNS"
+  },
+  "fred_cd12_rate": {
+    "bytes": 2072,
+    "citation": "Federal Deposit Insurance Corporation, National Rates and Rate Caps, via FRED series NDR12MCD.",
+    "filename": "fred_NDR12MCD.csv",
+    "retrieved_utc": "2026-09-23T21:06:25+00:00",
+    "sha256": "d0de5850fd1d9f2ca25e8ca35602be7bcd2876beaa693f9713adf2b841f77b92",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NDR12MCD"
+  },
+  "fred_cpi": {
+    "bytes": 17744,
+    "citation": "U.S. Bureau of Labor Statistics, CPI-U, via FRED series CPIAUCSL.",
+    "filename": "fred_CPIAUCSL.csv",
+    "retrieved_utc": "2026-09-23T21:06:25+00:00",
+    "sha256": "f8ecddf53a9a9a74dda92c2c4204e6039466fcb744bc74171b73b5f6aac48119",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
+  },
+  "fred_personal_loan_24m": {
+    "bytes": 8926,
+    "citation": "Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBPER24NS.",
+    "filename": "fred_TERMCBPER24NS.csv",
+    "retrieved_utc": "2026-09-23T21:06:24+00:00",
+    "sha256": "cb8c50962126185e4ed16f0023537ecfcbb551713208d7a84d6ee3ffefa7fdcc",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBPER24NS"
+  },
+  "fred_savings_rate": {
+    "bytes": 2068,
+    "citation": "Federal Deposit Insurance Corporation, National Rates and Rate Caps, via FRED series SNDR.",
+    "filename": "fred_SNDR.csv",
+    "retrieved_utc": "2026-09-23T21:06:24+00:00",
+    "sha256": "bb6156ef8119e1386ecdee2a0949963077e4e0d6631089232c66798df1ef1fd6",
+    "terms": "Public domain US government data via FRED.",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SNDR"
+  },
+  "scf2022_summary": {
+    "bytes": 2869639,
+    "citation": "Board of Governors of the Federal Reserve System (2023). Survey of Consumer Finances 2022, summary extract public data. https://www.federalreserve.gov/econres/scfindex.htm",
+    "filename": "scfp2022s.zip",
+    "retrieved_utc": "2026-09-23T21:06:23+00:00",
+    "sha256": "3bb4d890ae2463ff6039ec7692e375f544dd98a55a37ca2cb2340354b9cc9d80",
+    "terms": "Public-use data released by the Board of Governors of the Federal Reserve System. Used here only to compute weighted quantile tables by income quintile.",
+    "url": "https://www.federalreserve.gov/econres/files/scfp2022s.zip"
+  }
+}

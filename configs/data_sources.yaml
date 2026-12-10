@@ -1,0 +1,70 @@
+sources:
+  - id: scf2022_summary
+    url: https://www.federalreserve.gov/econres/files/scfp2022s.zip
+    filename: scfp2022s.zip
+    description: >-
+      Federal Reserve Board, 2022 Survey of Consumer Finances, summary extract public
+      data (Stata format; five implicates per household; survey weights WGT).
+    terms: >-
+      Public-use data released by the Board of Governors of the Federal Reserve System.
+      Used here only to compute weighted quantile tables by income quintile.
+    citation: >-
+      Board of Governors of the Federal Reserve System (2023). Survey of Consumer
+      Finances 2022, summary extract public data.
+      https://www.federalreserve.gov/econres/scfindex.htm
+
+  - id: fred_cc_apr_assessed
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBCCINTNS
+    filename: fred_TERMCBCCINTNS.csv
+    description: Commercial bank interest rate on credit card plans, accounts assessed interest (Fed G.19), percent.
+    terms: Federal Reserve G.19 statistical release, redistributed by FRED (public domain US government data).
+    citation: Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBCCINTNS.
+
+  - id: fred_cc_apr_all
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBCCALLNS
+    filename: fred_TERMCBCCALLNS.csv
+    description: Commercial bank interest rate on credit card plans, all accounts (Fed G.19), percent.
+    terms: Public domain US government data via FRED.
+    citation: Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBCCALLNS.
+
+  - id: fred_personal_loan_24m
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBPER24NS
+    filename: fred_TERMCBPER24NS.csv
+    description: Finance rate on 24-month personal loans at commercial banks (Fed G.19), percent.
+    terms: Public domain US government data via FRED.
+    citation: Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBPER24NS.
+
+  - id: fred_auto_loan_60m
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFLPBCIANM60NM
+    filename: fred_RIFLPBCIANM60NM.csv
+    description: Finance rate on 60-month new-car loans at commercial banks (Fed G.19), percent.
+    terms: Public domain US government data via FRED.
+    citation: Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series RIFLPBCIANM60NM.
+
+  - id: fred_auto_loan_48m
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBAUTO48NS
+    filename: fred_TERMCBAUTO48NS.csv
+    description: Finance rate on 48-month new-car loans at commercial banks (Fed G.19), percent.
+    terms: Public domain US government data via FRED.
+    citation: Board of Governors of the Federal Reserve System, G.19 Consumer Credit, via FRED series TERMCBAUTO48NS.
+
+  - id: fred_savings_rate
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SNDR
+    filename: fred_SNDR.csv
+    description: FDIC national rate on non-jumbo savings deposits, percent.
+    terms: Public domain US government data via FRED.
+    citation: Federal Deposit Insurance Corporation, National Rates and Rate Caps, via FRED series SNDR.
+
+  - id: fred_cd12_rate
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NDR12MCD
+    filename: fred_NDR12MCD.csv
+    description: FDIC national rate on non-jumbo 12-month CDs, percent.
+    terms: Public domain US government data via FRED.
+    citation: Federal Deposit Insurance Corporation, National Rates and Rate Caps, via FRED series NDR12MCD.
+
+  - id: fred_cpi
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL
+    filename: fred_CPIAUCSL.csv
+    description: Consumer Price Index for All Urban Consumers, all items, seasonally adjusted (BLS).
+    terms: Public domain US government data via FRED.
+    citation: U.S. Bureau of Labor Statistics, CPI-U, via FRED series CPIAUCSL.

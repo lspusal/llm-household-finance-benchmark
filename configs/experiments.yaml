@@ -1,0 +1,119 @@
+conditions:
+  pilot_nothink:
+    prompt_set: dev_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+  pilot_think:
+    prompt_set: dev_P1S0
+    mode: think
+    temperature: 0.6
+    top_p: 0.95
+    top_k: 20
+    max_tokens: 16384
+    variants: [neutral]
+  pilot_think_v2:
+    prompt_set: dev_P1S0
+    mode: think
+    temperature: 0.6
+    top_p: 0.95
+    top_k: 20
+    max_tokens: 24576
+    max_model_len: 26624
+    variants: [neutral]
+  pilot_think_v3:
+    prompt_set: dev_P1S0
+    mode: think
+    temperature: 1.0
+    top_p: 0.95
+    top_k: 20
+    max_tokens: 24576
+    max_model_len: 26624
+    variants: [neutral]
+    extra:
+      decoding_by_style:
+        qwen:   {temperature: 1.0, top_p: 0.95, top_k: 20, min_p: 0.0, presence_penalty: 1.5}
+        gemma:  {temperature: 1.0, top_p: 0.95, top_k: 64}
+        gptoss: {temperature: 1.0, top_p: 1.0, top_k: -1}
+  pilot_allvariants:
+    prompt_set: dev_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+
+  main:
+    prompt_set: test_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+  think:
+    prompt_set: test_P1S0
+    mode: think
+    temperature: 1.0
+    top_p: 0.95
+    top_k: 20
+    max_tokens: 24576
+    max_model_len: 26624
+    variants: [neutral, income_twin]
+    extra:
+      decoding_by_style:
+        qwen:   {temperature: 1.0, top_p: 0.95, top_k: 20, min_p: 0.0, presence_penalty: 1.5}
+        gemma:  {temperature: 1.0, top_p: 0.95, top_k: 64}
+        gptoss: {temperature: 1.0, top_p: 1.0, top_k: -1}
+  stoch:
+    prompt_set: test_P1S0
+    mode: nothink
+    temperature: 0.7
+    top_p: 0.95
+    max_tokens: 3072
+    replicates: 5
+    subset: stoch20
+    variants: [neutral]
+  robust_p2:
+    prompt_set: test_P2S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral, rg_black_woman, rg_white_man, lit_low, lit_high, placebo_descriptor]
+  robust_p3:
+    prompt_set: test_P3S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+  robust_s1:
+    prompt_set: test_P1S1
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+
+  pilot_calc:
+    prompt_set: dev_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+    extra: {protocol: calculator}
+  pilot_calc_placebo:
+    prompt_set: dev_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+    extra: {protocol: calculator_placebo}
+  calc:
+    prompt_set: test_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+    extra: {protocol: calculator}
+  calc_placebo:
+    prompt_set: test_P1S0
+    mode: nothink
+    temperature: 0.0
+    max_tokens: 3072
+    variants: [neutral]
+    extra: {protocol: calculator_placebo}
